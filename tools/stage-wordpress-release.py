@@ -104,7 +104,7 @@ def stage(tag, output, fetcher=fetch):
     evidence = {"tag": tag, "version": version, "source": reference["sha"],
                 "release": release["html_url"], "zip_sha256": digest,
                 "files": {name: hashlib.sha256(content).hexdigest() for name, content in files.items()},
-                "website": "https://kieransimkin.co.uk/danceflow/"}
+                "website": "https://kieransimkin.co.uk/danceflow/epk-social-metadata/"}
     (output.parent / "wordpress-publication.json").write_text(json.dumps(evidence, indent=2) + "\n", "utf-8")
     return evidence
 

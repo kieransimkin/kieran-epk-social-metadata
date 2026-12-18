@@ -38,7 +38,7 @@ jobs:
           build-dir: build/kieran-epk-social-metadata
           categories: plugin_repo
           slug: kieran-epk-social-metadata
-          wp-version: '7.1.3'
+          wp-version: '7.2'
       - uses: actions/upload-artifact@v7
         with:
           name: tested-plugin
@@ -60,6 +60,6 @@ jobs:
           RELEASE_TAG: ${{ github.ref_name }}
         run: |
           (cd dist && sha256sum --check SHA256SUMS.txt)
-          gh release create "$RELEASE_TAG" dist/* --repo "$GITHUB_REPOSITORY" --verify-tag --title "EPK Social Metadata $RELEASE_TAG" --notes "Validated source: $GITHUB_SHA. PHP contracts, package reproducibility and Plugin Check passed. Website: https://kieransimkin.co.uk/danceflow/"
+          gh release create "$RELEASE_TAG" dist/* --repo "$GITHUB_REPOSITORY" --verify-tag --title "EPK Social Metadata $RELEASE_TAG" --notes "Validated source: $GITHUB_SHA. PHP contracts, package reproducibility and Plugin Check passed. Website: https://kieransimkin.co.uk/danceflow/epk-social-metadata/"
           gh release download "$RELEASE_TAG" --repo "$GITHUB_REPOSITORY" --dir downloaded
           (cd downloaded && sha256sum --check SHA256SUMS.txt)

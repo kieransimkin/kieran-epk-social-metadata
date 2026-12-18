@@ -2,9 +2,9 @@
 Contributors: kieransimkin0
 Tags: open graph, schema, music
 Requires at least: 6.7
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 8.0
-Stable tag: 1.2.6
+Stable tag: 1.2.7
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/old-licenses/gpl-2.0.html
 
@@ -42,6 +42,9 @@ No. The plugin is independent and does not require an external account.
 No. Search engines and sharing services decide how to present a page.
 
 == Changelog ==
+
+= 1.2.7 =
+* Link to the project guide from the plugin details.
 
 = 1.2.6 =
 * Normalize Git text to LF for stable source and package hashes while keeping Windows command scripts CRLF.
