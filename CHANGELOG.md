@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.2.7 - 2026-12-18
+
+- Link the package homepage to the dedicated project guide.
+
 ## 1.2.6 - 2026-11-02
 
 - Normalize Git text to LF for deterministic Windows/Linux source and plugin package hashes.
